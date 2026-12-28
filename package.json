@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "node initiate && next dev",
-    "build": "node initiate && next build",
-    "start": "node initiate && next start",
+    "dev": "node init && node initiate && next dev",
+    "build": "node init && node initiate && next build",
+    "start": "node init && node initiate && next start",
     "lint": "next lint"
   },
   "dependencies": {
